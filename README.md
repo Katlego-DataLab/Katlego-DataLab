@@ -1,6 +1,6 @@
-# 🤖 Katlego Mathebula 📊
+#  Katlego Mathebula 
 
-Hi, I'm Katlego! 👋 I'm an **AI & Machine Learning Engineer** and **Data Scientist** with a **Diploma in Mathematical Sciences**. I build end-to-end ML, agentic AI and RAG solutions that are **deployed, explainable and reliable**, from modelling **18M+ banking transactions** and LSTM forecasting to **multi-agent systems on Amazon Bedrock AgentCore**.
+Hi, I'm Katlego! I'm an **AI & Machine Learning Engineer** and **Data Scientist** with a **Diploma in Mathematical Sciences**. I build end-to-end ML, agentic AI and RAG solutions that are **deployed, explainable and reliable**, from modelling **18M+ banking transactions** and LSTM forecasting to **multi-agent systems on Amazon Bedrock AgentCore**.
 
 I'm a **Udacity Future AWS Agent Engineer Nanodegree** graduate (2026), and I love turning messy data into tools that help people make better decisions. 🚀
 
