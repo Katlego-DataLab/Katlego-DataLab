@@ -2,7 +2,7 @@
 
 Hi, I'm Katlego! I'm an **AI & Machine Learning Engineer** and **Data Scientist** with a **Diploma in Mathematical Sciences**. I build end-to-end ML, agentic AI and RAG solutions that are **deployed, explainable and reliable**, from modelling **18M+ banking transactions** and LSTM forecasting to **multi-agent systems on Amazon Bedrock AgentCore**.
 
-I'm a **Udacity Future AWS Agent Engineer Nanodegree** graduate (2026), and I love turning messy data into tools that help people make better decisions. 🚀
+I'm a **Udacity Future AWS Agent Engineer Nanodegree** graduate (2026), and I love turning messy data into tools that help people make better decisions. 
 
 🌐 **Portfolio:** [katlego-datalab.github.io/MathebulaKatlegoPortfolio](https://katlego-datalab.github.io/MathebulaKatlegoPortfolio/)
 
@@ -99,32 +99,32 @@ I work across the full lifecycle: **data cleaning → feature engineering → mo
 
 | Project | Highlights |
 |---|---|
-| **🛍️ Enterprise Multi-Agent Customer Support System** <br> *Udacity Capstone* | Five-agent system (orchestrator + inventory, policy, refund and communication agents) on **Claude Haiku 4.5 & Sonnet 4.5**, using **Strands Agents SDK, Bedrock AgentCore, Knowledge Bases, DynamoDB**, guardrails, memory and X-Ray tracing. |
-| [🏦 **Nedbank Customer Engagement ML Model**](https://github.com/Katlego-DataLab/Nedbank-ML-Data-Sceince-Competition-) | Pipeline on **18M+ transactions** and **100+ features**, with a two-stage model (activity classifier × Poisson regressor), isotonic calibration and **RMSLE ~0.35**. Segments 3,584 customers into Active, At-Risk and Dormant in a live dashboard. |
-| **🎙️ Jozi Buddy: Politically Neutral Voice Agent** | Real-time speech-to-speech agent on **Strands BidiAgent + Amazon Nova Sonic**, answering questions on six parties' 2026 manifestos with **page-level citations** and enforced neutrality. |
-| [📞 **Telco Churn Prediction**](https://github.com/Katlego-DataLab/Predictive-Customer-Retention-Intelligence-for-TELECOM) | **R** Random Forest on 7,000+ records: **AUC 0.987** and **96.8% recall** on high-risk customers, using leakage prevention, ROSE sampling and repeated 10-fold CV. |
-| [🏨 **Tourism Time-Series (SARIMA vs LSTM)**](https://github.com/Katlego-DataLab/Tourist-Accommodation-Time-Series-SARIMA-LSTM) | Forecasting South Africa's tourist accommodation sector (2007–2024), where the LSTM beat SARIMA and ARIMA baselines. |
-| [🤖 **RAG Chatbot**](https://github.com/Katlego-DataLab/DecodeLabs-01-Rag_ChatBot) | Hybrid rule-based + RAG chatbot built with **HuggingFace Sentence Transformers, FAISS and Streamlit**. Deployed live. |
-| [🎯 **Career Recommender**](https://github.com/Katlego-DataLab/DecodeLabs-03-Recommender-Logic) | Built from scratch with **custom TF-IDF + cosine similarity** (no sklearn) across 15 career profiles. |
-| [🛒 **E-Commerce Intelligence Platform**](https://github.com/Katlego-DataLab/E-Commerce-Revenue-Customer-Intelligence-Platform-FUTURE_DS_01) | End-to-end **R** pipeline that turns raw e-commerce data into analysis-ready outputs. |
-| **📚 LearnLoop: AI Learning Platform** <br> *Team of 3* | Full-stack app with a **FastAPI** backend, **React/TypeScript** frontend and four **Gemini-powered agents**, deployed on **Netlify** with a server-side proxy that keeps API keys private. |
-| **🦺 PPE AI Detection System** | **YOLOv8 + OpenCV + PyTorch** detection of PPE compliance and violations in real time across 10 classes. |
+| ** Enterprise Multi-Agent Customer Support System** <br> *Udacity Capstone* | Five-agent system (orchestrator + inventory, policy, refund and communication agents) on **Claude Haiku 4.5 & Sonnet 4.5**, using **Strands Agents SDK, Bedrock AgentCore, Knowledge Bases, DynamoDB**, guardrails, memory and X-Ray tracing. |
+| [ **Nedbank Customer Engagement ML Model**](https://github.com/Katlego-DataLab/Nedbank-ML-Data-Sceince-Competition-) | Pipeline on **18M+ transactions** and **100+ features**, with a two-stage model (activity classifier × Poisson regressor), isotonic calibration and **RMSLE ~0.35**. Segments 3,584 customers into Active, At-Risk and Dormant in a live dashboard. |
+| ** Jozi Buddy: Politically Neutral Voice Agent** | Real-time speech-to-speech agent on **Strands BidiAgent + Amazon Nova Sonic**, answering questions on six parties' 2026 manifestos with **page-level citations** and enforced neutrality. |
+| [ **Telco Churn Prediction**](https://github.com/Katlego-DataLab/Predictive-Customer-Retention-Intelligence-for-TELECOM) | **R** Random Forest on 7,000+ records: **AUC 0.987** and **96.8% recall** on high-risk customers, using leakage prevention, ROSE sampling and repeated 10-fold CV. |
+| [ **Tourism Time-Series (SARIMA vs LSTM)**](https://github.com/Katlego-DataLab/Tourist-Accommodation-Time-Series-SARIMA-LSTM) | Forecasting South Africa's tourist accommodation sector (2007–2024), where the LSTM beat SARIMA and ARIMA baselines. |
+| [ **RAG Chatbot**](https://github.com/Katlego-DataLab/DecodeLabs-01-Rag_ChatBot) | Hybrid rule-based + RAG chatbot built with **HuggingFace Sentence Transformers, FAISS and Streamlit**. Deployed live. |
+| [ **Career Recommender**](https://github.com/Katlego-DataLab/DecodeLabs-03-Recommender-Logic) | Built from scratch with **custom TF-IDF + cosine similarity** (no sklearn) across 15 career profiles. |
+| [ **E-Commerce Intelligence Platform**](https://github.com/Katlego-DataLab/E-Commerce-Revenue-Customer-Intelligence-Platform-FUTURE_DS_01) | End-to-end **R** pipeline that turns raw e-commerce data into analysis-ready outputs. |
+| ** LearnLoop: AI Learning Platform** <br> *Team of 3* | Full-stack app with a **FastAPI** backend, **React/TypeScript** frontend and four **Gemini-powered agents**, deployed on **Netlify** with a server-side proxy that keeps API keys private. |
+| ** PPE AI Detection System** | **YOLOv8 + OpenCV + PyTorch** detection of PPE compliance and violations in real time across 10 classes. |
 
 ---
 
 ## 🏆 Achievements
 
-- 🎓 **Udacity Future AWS Agent Engineer Nanodegree** (2026)
-- ☁️ **AWS AI Practitioner Challenge** (2026) and **AWS Cloud Fundamentals** (2025)
-- 🏦 Built a calibrated ML pipeline on **18M+ banking transactions** for the Nedbank ML & Data Science Competition
-- 📉 LSTM forecasting model that outperformed SARIMA and ARIMA baselines on **18.5 years** of Stats SA data
+-  **Udacity Future AWS Agent Engineer Nanodegree** (2026)
+-  **AWS AI Practitioner Challenge** (2026) and **AWS Cloud Fundamentals** (2025)
+- Built a calibrated ML pipeline on **18M+ banking transactions** for the Nedbank ML & Data Science Competition
+-  LSTM forecasting model that outperformed SARIMA and ARIMA baselines on **18.5 years** of Stats SA data
 
 ---
 
 ## 📚 Education & Certifications
 
 - **Cape Peninsula University of Technology (CPUT)**: Diploma in Mathematical Sciences, NQF Level 6 *(Completed 2025)*
-  Statistics · Applied Mathematics · Operations Research · Programming
+  Statistics · Applied Mathematics · Data Management  · Programming
 
 **Certifications:**
 - Future AWS Agent Engineer Nanodegree, Udacity (2026)
@@ -145,13 +145,10 @@ I work across the full lifecycle: **data cleaning → feature engineering → mo
 
 ---
 
-## 📍 Currently Based In
-- Midrand, Gauteng, South Africa
-
 ## ✨ Personal Beliefs
 
 I believe in **data-driven decisions, clean reproducible work, and shipping things that actually get used**. With curiosity, discipline and consistency, I can keep growing.
 
-> *"Turning data into decisions."* 🚀
+> *"Turning data into decisions."* 
 
-⚡ **Currently exploring:** Agentic AI, multi-agent systems and voice agents on AWS.
+ **Currently exploring:** Agentic AI, multi-agent systems and voice agents on AWS.
